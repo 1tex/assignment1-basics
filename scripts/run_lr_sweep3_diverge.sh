@@ -46,3 +46,4 @@ echo "全部已启动。建议重点观察 1e-2 / 1.5e-2 是否出现 loss/val_l
 echo "查看某条日志：tail -f runs/ts_lr3_1e-2.out"
 
 
+

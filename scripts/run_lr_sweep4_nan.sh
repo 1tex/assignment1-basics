@@ -46,3 +46,4 @@ echo "全部已启动。重点关注是否出现：loss 迅速飙升 / NaN / inf
 echo "查看日志：tail -f runs/ts_lr4_2e-2.out"
 
 
+

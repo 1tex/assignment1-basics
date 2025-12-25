@@ -41,3 +41,4 @@ echo
 echo "全部已启动。查看某条日志：tail -f runs/ts_lr2_8e-4.out"
 
 
+
