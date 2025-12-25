@@ -161,3 +161,25 @@ cython_debug/
 
 .ruff_cache/
 *.zip
+
+# =========================
+# CS336 training artifacts
+# =========================
+
+# experiment outputs / logs
+runs/
+wandb/
+
+*.out
+*.jsonl
+*.tsv
+
+# checkpoints
+*.pt
+*.pth
+*.ckpt
+
+# tokenized datasets / binaries
+data/tokens/
+*.bin
+*.npy
