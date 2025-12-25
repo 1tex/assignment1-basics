@@ -183,3 +183,6 @@ wandb/
 data/tokens/
 *.bin
 *.npy
+
+# tokenizer training subset (derived, can be regenerated; too large for GitHub)
+data/tokenizer/tokenizer_train_subset.txt
